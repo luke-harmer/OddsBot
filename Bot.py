@@ -3,7 +3,7 @@ from discord import app_commands
 import sqlite3
 import math
 
-TOKEN = "MTQwMzgxNDA3NzI4MDY4MjE0Ng.GA1g3R.y8-Y0BIObDuw6bZt1tammjQoCeaRqtSgQ2fjfE"
+TOKEN = "Token here"
 ALLOWED_ROLE = "Bot Manager"  # Change to your allowed role name
 
 # ───────────────────────────────
